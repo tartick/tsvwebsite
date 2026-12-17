@@ -3,6 +3,24 @@
   "trailingSlash": false,
   "headers": [
     {
+      "source": "/pres/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noai, noimageai"
+        }
+      ]
+    },
+    {
+      "source": "/assets/pres/:path*",
+      "headers": [
+        {
+          "key": "X-Robots-Tag",
+          "value": "noindex, nofollow, noarchive, nosnippet, noai, noimageai"
+        }
+      ]
+    },
+    {
       "source": "/tools",
       "headers": [
         {
